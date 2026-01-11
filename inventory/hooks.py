@@ -136,6 +136,16 @@ app_license = "mit"
 # Document Events
 # ---------------
 # Hook on document methods and events
+doc_events = {
+    "Employee": {
+        "before_insert": "inventory.inventory.employee_hooks.set_company_images"
+    }
+}
+
+
+
+
+
 
 # doc_events = {
 # 	"*": {
@@ -247,3 +257,11 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+
+# jinja = {
+# 	"methods": [
+#         "inventory.inventory.employee_hooks.    ```````````set_company_images",
+#         "inventory.inventory.employee_hooks.get_company_images"     
+#     ]
+# }
